@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+schedule
+# web API
+Flask
+flask-cors
+playwright
+
+
