@@ -1,5 +1,5 @@
 EMAIL = "vishxx3@gmail.com"            
-APP_PASSWORD = "lewsywidrzsytigp"       
+APP_PASSWORD = "***"       
 SUBSCRIPTIONS_FILE = "subscriptions.json"
 
 # How often to check prices (hours)
